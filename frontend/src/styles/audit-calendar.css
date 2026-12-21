@@ -1,0 +1,85 @@
+.audit-page { display: grid; gap: 12px; min-width: 0; }
+.audit-workspace { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(280px, 1fr); align-items: start; gap: 16px; }
+.audit-calendar-panel, .audit-details { background: #fff; border: 1px solid #e1e9ed; border-radius: 16px; min-width: 0; }
+.audit-calendar-panel { padding: 16px; }
+.audit-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.audit-month-controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.audit-month-icon { color: #344f6a; background: #d5eae6; border-radius: 9px; width: 36px; height: 36px; display: grid; place-items: center; }
+.audit-month-controls h2 { font-size: 19px; margin: 0 5px 0 0; letter-spacing: -.4px; }
+.audit-arrows, .audit-pagination > div { display: flex; gap: 3px; }
+.audit-arrows button, .audit-pagination button { padding: 6px; border-radius: 7px; }
+.audit-today-button { font-size: 12px; padding: 7px 10px; }
+.audit-mode { display: flex; background: #f4f7f9; padding: 3px; border-radius: 9px; gap: 3px; }
+.audit-mode button { background: transparent; border: 0; padding: 6px 9px; font-size: 11px; color: #52697d; }
+.audit-mode button[aria-pressed="true"] { background: #fff; color: #172c43; font-weight: 650; box-shadow: 0 1px 4px #172c431c; }
+.audit-month-summary { display: grid; grid-template-columns: 1fr 1fr 1.5fr; gap: 10px; background: #f4f7f9; border: 1px solid #eaf0f2; border-radius: 10px; padding: 10px; margin: 14px 0; }
+.audit-month-summary > div { padding: 0 9px; min-width: 0; }
+.audit-month-summary > div + div { border-left: 1px solid #dce5e7; }
+.audit-month-summary strong { display: block; font-size: 19px; font-weight: 650; letter-spacing: -.5px; overflow-wrap: anywhere; line-height: 1.3; }
+.audit-month-summary span { font-size: 11px; color: #62788a; }
+.audit-weekdays, .audit-days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.audit-weekdays { gap: 4px; margin: 0 0 6px; }
+.audit-weekdays span { text-align: center; font-size: 11px; font-weight: 650; color: #62788a; padding: 6px 0; }
+.audit-days { gap: 4px; }
+.audit-day { display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 8px; padding: 7px; min-height: 75px; border: 1px solid #e6ecef; border-radius: 8px; background: #fff; min-width: 0; text-align: left; position: relative; }
+.audit-day.weekend { background: #f4f7f9; }
+.audit-day.outside { background: #f7f9fa; color: #93a5b1; }
+.audit-day:hover { background: #eff8f5; border-color: #78bdb5; }
+.audit-day[aria-pressed="true"] { background: #e6f3ef; border-color: #78bdb5; box-shadow: inset 0 0 0 1px #78bdb5; color: #172c43; }
+.audit-day-number { width: 23px; height: 23px; display: grid; place-items: center; font-size: 12px; font-weight: 650; border-radius: 7px; }
+.audit-day[aria-current="date"] .audit-day-number { background: #172c43; color: white; }
+.audit-day-info { display: flex; align-items: center; gap: 4px; border-radius: 5px; font-size: 10px; max-width: 100%; min-height: 21px; }
+.audit-day-info i { flex-shrink: 0; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.audit-day-info strong { font-size: 11px; font-weight: 700; }
+.audit-day.low .audit-day-info { background: #d5eae6; color: #355e58; padding: 3px 5px; }
+.audit-day.medium .audit-day-info { background: #78bdb5; color: #172c43; padding: 3px 5px; }
+.audit-day.high .audit-day-info { background: #344f6a; color: white; padding: 3px 5px; }
+.audit-day.outside .audit-day-info { opacity: .55; }
+.audit-legend { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; font-size: 11px; color: #62788a; margin-top: 12px; }
+.audit-legend span { display: flex; align-items: center; gap: 5px; }
+.audit-legend i { width: 11px; height: 11px; border-radius: 3px; }
+.audit-legend .none { background: #f4f7f9; border: 1px solid #e1e9ed; }
+.audit-legend .low { background: #d5eae6; }
+.audit-legend .medium { background: #78bdb5; }
+.audit-legend .high { background: #344f6a; }
+.audit-mode-note { font-size: 11px; line-height: 1.45; margin-top: 8px; }
+.audit-details { overflow: hidden; }
+.audit-details-header { padding: 17px; background: #172c43; color: white; display: grid; gap: 5px; }
+.audit-details-header > span { color: #b8dad7; font-size: 12px; }
+.audit-details-header h3 { font-size: 20px; margin: 0; font-weight: 650; letter-spacing: -.4px; }
+.audit-day-summary { display: grid; grid-template-columns: .65fr 1.35fr; gap: 10px; padding-top: 12px; margin-top: 8px; border-top: 1px solid #ffffff26; }
+.audit-day-summary strong { display: block; font-size: 18px; font-weight: 650; line-height: 1.2; overflow-wrap: anywhere; }
+.audit-day-summary span { font-size: 11px; color: #b8dad7; }
+.audit-search { display: flex; gap: 8px; align-items: center; border: 1px solid #dce5e8; margin: 12px 14px 2px; border-radius: 8px; padding: 0 9px; color: #62788a; }
+.audit-search input { border: 0; outline: none; flex: 1; min-width: 0; padding: 8px 0; font-size: 12px; }
+.audit-search:focus-within { outline: 2px solid #78bdb5; }
+.audit-records { padding: 0 14px; }
+.audit-record { display: flex; gap: 9px; align-items: flex-start; padding: 11px 0; border-bottom: 1px solid #edf1f3; }
+.audit-record-icon { color: #344f6a; background: #d5eae6; border-radius: 8px; width: 31px; height: 31px; flex-shrink: 0; display: grid; place-items: center; }
+.audit-record-content { flex: 1; min-width: 0; display: grid; gap: 4px; }
+.audit-record-name { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 5px; font-size: 12px; font-weight: 650; }
+.audit-record-name a { color: #172c43; text-decoration: none; display: inline-flex; align-items: center; gap: 3px; }
+.audit-record-name a:hover { text-decoration: underline; }
+.audit-record-name strong { font-size: 12px; color: #344f6a; }
+.audit-record-meta { display: flex; gap: 6px; align-items: center; font-size: 10px; color: #62788a; }
+.audit-operation { color: #345d57; background: #eaf4f1; border-radius: 5px; padding: 2px 5px; }
+.audit-record-time { display: flex; align-items: center; gap: 4px; font-size: 10px; color: #62788a; flex-wrap: wrap; }
+.audit-pagination { display: flex; gap: 8px; justify-content: space-between; align-items: center; padding: 11px 14px; font-size: 11px; color: #62788a; }
+.audit-empty { display: grid; place-items: center; text-align: center; padding: 35px 18px; gap: 6px; color: #62788a; }
+.audit-empty strong { color: #344f6a; font-size: 13px; }
+.audit-empty p, .audit-no-results { font-size: 12px; }
+.audit-no-results { text-align: center; padding: 20px 0; }
+@media (min-width: 1450px) { .audit-day { min-height: 87px; } }
+@media (max-width: 1150px) { .audit-workspace { grid-template-columns: 1fr; } }
+@media (max-width: 620px) {
+  .audit-calendar-panel { padding: 10px; }
+  .audit-day { min-height: 57px; padding: 4px 2px; gap: 3px; }
+  .audit-day-info { gap: 2px; }
+  .audit-day-info i, .audit-day-info > span { display: none; }
+  .audit-day.low .audit-day-info, .audit-day.medium .audit-day-info, .audit-day.high .audit-day-info { padding: 2px; }
+  .audit-days, .audit-weekdays { gap: 2px; }
+  .audit-month-summary { gap: 3px; padding: 7px 3px; }
+  .audit-month-summary > div { padding: 0 4px; }
+  .audit-month-summary strong { font-size: 15px; }
+  .audit-month-summary span { font-size: 10px; }
+}

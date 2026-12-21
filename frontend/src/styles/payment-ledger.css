@@ -1,0 +1,79 @@
+.payment-ledger-page { display:grid; gap:14px; min-width:0; }
+.payment-heading { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+.payment-heading h2 { margin:0 0 4px; font-size:20px; letter-spacing:-.4px; }
+.payment-heading p { font-size:12px; }
+.payment-heading-actions { display:flex; gap:8px; flex-wrap:wrap; }
+.payment-heading-actions button { font-size:13px; padding:10px 13px; }
+.payment-overview { display:grid; grid-template-columns:1.2fr 1fr 1fr; border:1px solid #e1e9ed; border-radius:14px; background:white; overflow:hidden; min-width:0; }
+.payment-overview > div { padding:17px; display:flex; align-items:center; gap:12px; min-width:0; }
+.payment-overview > div + div { border-left:1px solid #edf1f3; }
+.payment-overview-total { background:#172c43; color:white; }
+.payment-overview-total > svg { color:#78bdb5; flex-shrink:0; }
+.payment-overview span { font-size:11px; color:#62788a; display:block; }
+.payment-overview-total span { color:#d5eae6; }
+.payment-overview strong { display:block; font-size:21px; font-weight:700; letter-spacing:-.4px; overflow-wrap:anywhere; }
+.payment-summary-icon { width:36px; height:36px; border-radius:9px; background:#e9eff4; color:#344f6a!important; display:grid!important; place-items:center; flex-shrink:0; }
+.payment-summary-icon.mint { background:#d5eae6; }
+.payment-ledger-panel { border:1px solid #e1e9ed; border-radius:14px; background:white; min-width:0; }
+.payment-ledger-filters { display:flex; align-items:center; justify-content:space-between; gap:10px; flex-wrap:wrap; padding:13px 16px; }
+.payment-ledger-search { display:flex; align-items:center; gap:7px; border:1px solid #d5e1e6; border-radius:8px; padding:0 10px; color:#62788a; }
+.payment-ledger-search input { font-size:13px; width:185px; border:0; outline:none; padding:8px 0; background:transparent; }
+.payment-ledger-search:focus-within { outline:2px solid #78bdb5; }
+.payment-ledger-selects { display:flex; gap:7px; align-items:center; flex-wrap:wrap; }
+.payment-ledger-selects .custom-select { min-width:140px; }
+.payment-ledger-reset { border:0; background:transparent; color:#62788a; font-size:12px; padding:7px; }
+.payment-ledger-scroll { overflow-x:auto; }
+.payment-ledger-table { width:100%; font-size:13px; }
+.payment-ledger-table th { padding:10px 12px; font-size:10px; color:#62788a; }
+.payment-ledger-table th:first-child,.payment-ledger-table td:first-child { padding-left:16px; }
+.payment-ledger-table th:last-child,.payment-ledger-table td:last-child { text-align:right; padding-right:16px; }
+.payment-ledger-table td { padding:9px 12px; height:51px; }
+.payment-sort { border:0; background:transparent; padding:0; font:inherit; letter-spacing:inherit; text-transform:inherit; color:inherit; gap:4px; }
+.payment-person { display:flex; align-items:center; gap:9px; }
+.payment-person-avatar { background:#d5eae6; color:#344f6a; width:32px; height:32px; flex-shrink:0; display:grid; place-items:center; font-size:11px; font-weight:700; border-radius:8px; }
+.payment-person a { display:inline-flex; align-items:center; gap:4px; font-weight:650; color:#172c43; text-decoration:none; }
+.payment-person a:hover { text-decoration:underline; }
+.payment-muted { color:#62788a; font-size:12px; }
+.payment-method { display:inline-flex; align-items:center; gap:5px; padding:5px 7px; font-size:11px; font-weight:600; border-radius:6px; }
+.payment-method.automatic { color:#344f6a; background:#e9eff4; }
+.payment-method.manual { background:#d5eae6; color:#365e58; }
+.payment-amount { font-weight:700; font-variant-numeric:tabular-nums; }
+.payment-pagination { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; padding:10px 16px; color:#62788a; font-size:12px; }
+.payment-pagination > div { display:flex; gap:7px; align-items:center; flex-wrap:wrap; }
+.payment-pagination > div > button { padding:6px; border-radius:7px; }
+.payment-pagination .custom-select { min-width:112px; }
+.payment-pagination .custom-select-trigger { min-height:31px; padding:5px 8px; font-size:11px; }
+.payment-pagination .custom-select-menu { top:auto; bottom:calc(100% + 5px); }
+.payment-empty { padding:30px 12px; display:grid; place-items:center; gap:5px; color:#62788a; text-align:center; }
+.payment-empty strong { color:#344f6a; font-size:14px; }
+.payment-empty p { font-size:12px; }
+.payment-calc { display:grid; gap:13px; padding:16px; background:#fff; border:1px solid #78bdb5; border-radius:14px; }
+.payment-calc-heading { display:flex; align-items:flex-start; justify-content:space-between; gap:8px; }
+.payment-calc-heading > div { display:flex; align-items:center; gap:10px; }
+.payment-calc-heading > div > svg { color:#344f6a; flex-shrink:0; }
+.payment-calc-heading h2 { margin:0 0 3px; font-size:17px; }
+.payment-calc-heading p { font-size:12px; }
+.payment-calc-close { padding:5px; border:0; }
+.payment-calc-fields { display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
+.payment-calc-stats { display:grid; grid-template-columns:1fr 1fr 1fr 1.5fr; background:#f4f7f9; border-radius:9px; padding:10px; gap:8px; }
+.payment-calc-stats > div { min-width:0; padding:4px 8px; }
+.payment-calc-stats > div + div { border-left:1px solid #dce5e8; }
+.payment-calc-stats strong { display:block; font-size:19px; font-weight:700; overflow-wrap:anywhere; }
+.payment-calc-stats span { color:#62788a; font-size:11px; }
+.payment-calc-footer { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; }
+.payment-calc-footer p { display:flex; align-items:center; gap:6px; font-size:12px; }
+.payment-calc-footer p svg { flex-shrink:0; }
+.payment-calc-footer button { font-size:12px; }
+@media(max-width:800px) {
+ .payment-overview { grid-template-columns:1fr 1fr; }
+ .payment-overview-total { grid-column:1/-1; }
+ .payment-overview > div { padding:12px; }
+ .payment-overview strong { font-size:17px; }
+ .payment-calc-stats { grid-template-columns:1fr 1fr; }
+}
+@media(max-width:450px) {
+ .payment-overview { grid-template-columns:1fr; }
+ .payment-overview > div + div { border-left:0; border-top:1px solid #edf1f3; }
+ .payment-ledger-search { width:100%; }
+ .payment-ledger-search input { width:100%; }
+}

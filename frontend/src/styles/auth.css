@@ -1,0 +1,158 @@
+/* Login je izolovan od stilova ostalih stranica. */
+.payreon-login {
+  min-height: 100vh;
+  min-height: 100svh;
+  padding: 18px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, 1fr);
+  gap: 18px;
+  background: #f4f7f9;
+  color: #172c43;
+}
+.payreon-login-art {
+  isolation: isolate;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  min-height: calc(100svh - 36px);
+  border-radius: 24px;
+  background: radial-gradient(ellipse at 80% 35%, #344f6a 0%, #172c43 72%);
+  color: white;
+  padding: clamp(28px, 4.5vw, 68px);
+}
+.payreon-login-brand {
+  font-size: clamp(30px, 3vw, 44px);
+  line-height: 1.1;
+  font-weight: 750;
+  letter-spacing: -2px;
+  color: inherit;
+  width: fit-content;
+}
+.payreon-login-brand span { color: #78bdb5; }
+.payreon-login-orbits {
+  position: absolute;
+  z-index: -1;
+  width: clamp(300px, 41vw, 700px);
+  aspect-ratio: 1;
+  left: 50%;
+  top: 44%;
+  transform: translate(-36%, -51%) rotate(-36deg);
+  opacity: .70;
+  pointer-events: none;
+  animation: payreon-orbit-drift 24s ease-in-out infinite;
+}
+.payreon-orbit {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid #d5eae624;
+  inset: 0;
+  transform: scaleY(.69);
+}
+.payreon-orbit.orbit-one {
+  background: linear-gradient(155deg, transparent 36%, #78bdb525 100%);
+  box-shadow: 0 0 70px #78bdb514;
+}
+.payreon-orbit.orbit-two {
+  inset: 13%;
+  border: 1px solid #78bdb55e;
+  background: linear-gradient(120deg, #d5eae61e, transparent 70%);
+}
+.payreon-orbit.orbit-three {
+  inset: 26%;
+  border: 1px solid #d5eae63d;
+  background: linear-gradient(155deg, #78bdb52b 10%, #172c4322 85%);
+}
+.payreon-orbit-core {
+  position: absolute;
+  inset: 32%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, #78bdb57a 0%, #78bdb52c 42%, transparent 72%);
+  filter: blur(12px);
+}
+.payreon-orbit-point {
+  position: absolute;
+  top: 25%;
+  right: 11%;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #d5eae6;
+  opacity: .55;
+  box-shadow: 0 0 16px #78bdb5;
+}
+.payreon-login-message { position: relative; max-width: 610px; }
+.payreon-login-message h2 {
+  margin: 0;
+  font-size: clamp(30px, 4.23vw, 65px);
+  font-weight: 650;
+  letter-spacing: -.055em;
+  line-height: 1.04;
+}
+.payreon-login-message h2 span { display: block; color: #78bdb5; }
+.payreon-login-message p {
+  margin-top: 18px;
+  color: #d5eae6;
+  font-size: clamp(13px, 1.15vw, 16px);
+  line-height: 1.6;
+  max-width: 390px;
+}
+.payreon-login-access {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px clamp(16px, 4vw, 64px);
+  min-width: 0;
+}
+.payreon-login-mobile { display: none; }
+.payreon-login-form { display: grid; gap: 19px; width: min(100%, 390px); animation: payreon-login-enter .35s ease-out; }
+.payreon-form-intro { margin-bottom: 9px; }
+.payreon-form-intro h1 { font-size: clamp(30px, 3vw, 43px); font-weight: 700; letter-spacing: -1.7px; margin: 0 0 7px; line-height: 1.2; }
+.payreon-form-intro p { font-size: 14px; color: #52697d; }
+.payreon-login-field { display: grid; gap: 7px; }
+.payreon-login-field label { font-size: 13px; font-weight: 600; color: #344f6a; }
+.payreon-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #d5e1e6;
+  background: white;
+  border-radius: 11px;
+  padding: 0 13px;
+  min-height: 49px;
+  color: #62788a;
+  transition: border-color .2s, box-shadow .2s;
+}
+.payreon-input-wrap > svg { flex-shrink: 0; }
+.payreon-input-wrap:focus-within { border-color: #78bdb5; box-shadow: 0 0 0 3px #78bdb52b; }
+.payreon-input-wrap input { min-width: 0; flex: 1; font-size: 14px; background: transparent; padding: 11px 0; border: 0; outline: none; }
+.payreon-input-wrap input:focus { outline: none; }
+.payreon-input-wrap input::placeholder { color: #62788a; font-size: 13px; }
+.payreon-password-toggle { padding: 6px; margin-right: -5px; color: #344f6a; background: transparent; border: 0; flex-shrink: 0; border-radius: 6px; }
+.payreon-password-toggle:hover { background: #d5eae6; }
+.payreon-login-submit { height: 49px; margin-top: 4px; display: flex; justify-content: center; gap: 9px; border: 1px solid #172c43; background: #172c43; color: white; font-size: 14px; font-weight: 650; border-radius: 11px; }
+.payreon-login-submit:hover:not(:disabled) { background: #344f6a; }
+.payreon-login-submit:disabled { opacity: .7; }
+.payreon-login-help { padding-top: 3px; text-align: center; }
+.payreon-login-help p { font-size: 12px; color: #52697d; line-height: 1.55; }
+.payreon-login-error { display: flex; align-items: flex-start; gap: 8px; padding: 11px 12px; font-size: 13px; color: #942e2e; background: #fce8e8; border-radius: 9px; overflow-wrap: anywhere; }
+.payreon-login-error svg { flex-shrink: 0; }
+.payreon-login-loading { display: flex; align-items: center; gap: 10px; font-size: 14px; color: #344f6a; }
+.payreon-spinner { animation: payreon-spin .9s linear infinite; }
+@keyframes payreon-orbit-drift {
+  0%, 100% { transform: translate(-36%, -51%) rotate(-36deg); }
+  50% { transform: translate(-37%, -53%) rotate(-29deg); }
+}
+@keyframes payreon-spin { to { transform: rotate(360deg); } }
+@keyframes payreon-login-enter { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: translateY(0); } }
+.loading { padding: 40px; }
+@media(max-width: 850px) {
+  .payreon-login { grid-template-columns: 1fr; padding: 0; gap: 0; }
+  .payreon-login-art { display: none; }
+  .payreon-login-access { min-height: 100vh; min-height: 100svh; flex-direction: column; gap: 36px; padding: 28px 22px; }
+  .payreon-login-mobile { display: block; width: min(100%,390px); color: #172c43; }
+}
+@media(prefers-reduced-motion: reduce) {
+  .payreon-login-form, .payreon-spinner, .payreon-login-orbits { animation: none; }
+}

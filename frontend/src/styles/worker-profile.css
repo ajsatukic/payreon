@@ -1,0 +1,150 @@
+/* Profil radnika - samo ova stranica */
+.worker-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  width: fit-content;
+  color: #344f6a;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+.worker-back-link:hover { color: #172c43; text-decoration: underline; }
+
+.worker-profile {
+  min-width: 0;
+  background: #fff;
+  border: 1px solid #e3ebef;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 5px 22px #172c4308;
+}
+.worker-cover {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 26px;
+  color: white;
+  background: radial-gradient(ellipse at 95% 0%, #344f6a 0%, #172c43 70%);
+}
+.worker-identity { display: flex; align-items: center; gap: 18px; min-width: 0; }
+.worker-avatar {
+  display: grid;
+  place-items: center;
+  flex: 0 0 72px;
+  height: 72px;
+  background: #d5eae6;
+  border: 4px solid #78bdb5;
+  color: #172c43;
+  border-radius: 19px;
+  font-size: 27px;
+  font-weight: 700;
+}
+.worker-identity-text { min-width: 0; }
+.worker-code { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; font-size: 11px; color: #d5eae6; }
+.worker-status {
+  display: inline-flex; align-items: center; gap: 5px;
+  padding: 3px 8px; border-radius: 20px;
+  color: #f4f7f9; background: #ffffff19;
+}
+.worker-status > span { width: 6px; height: 6px; border-radius: 50%; background: #c5cdd5; }
+.worker-status.active { color: #d5eae6; background: #78bdb524; }
+.worker-status.active > span { background: #78bdb5; }
+.worker-cover h2 { color: white; font-size: clamp(22px, 3vw, 30px); line-height: 1.15; margin: 8px 0; overflow-wrap: anywhere; }
+.worker-meta { display: flex; gap: 12px; flex-wrap: wrap; color: #d5eae6; font-size: 12px; }
+.worker-meta span { display: inline-flex; align-items: center; gap: 6px; }
+.worker-meta svg { flex-shrink: 0; color: #78bdb5; }
+.worker-cover-total { border-left: 1px solid #ffffff26; padding-left: 24px; flex-shrink: 0; }
+.worker-cover-total > span, .worker-cover-total small { display: block; font-size: 11px; color: #d5eae6; letter-spacing: 0; }
+.worker-cover-total strong { display: block; font-size: clamp(21px, 2.5vw, 32px); margin: 5px 0; font-weight: 650; }
+.worker-profile-nav {
+  display: flex; align-items: stretch; flex-wrap: wrap; gap: 20px;
+  padding: 0 22px; border-bottom: 1px solid #e3ebef;
+}
+.worker-profile-nav button {
+  border: 0; border-bottom: 3px solid transparent;
+  border-radius: 0; padding: 16px 4px 13px;
+  color: #62788a; background: transparent; font-size: 13px; font-weight: 600;
+}
+.worker-profile-nav button:hover, .worker-profile-nav button.active { color: #172c43; background: transparent; }
+.worker-profile-nav button.active { border-bottom-color: #78bdb5; }
+.worker-profile-nav button > span {
+  border-radius: 20px; background: #f4f7f9; color: #344f6a; font-size: 11px; padding: 2px 7px;
+}
+.worker-profile-nav button.active > span { background: #d5eae6; }
+.worker-tab-content { animation: worker-profile-in .18s ease-out; min-width: 0; }
+@keyframes worker-profile-in { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: translateY(0); } }
+
+.worker-overview-grid {
+  display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.4fr);
+}
+.worker-personal, .worker-financial { padding: 22px; min-width: 0; }
+.worker-personal { border-right: 1px solid #e3ebef; }
+.worker-personal h2, .worker-financial h2, .worker-profile-section h2 { font-size: 16px; margin: 0 0 13px; font-weight: 650; }
+.worker-data-list { margin: 0; }
+.worker-data-row {
+  display: flex; align-items: center; gap: 11px; padding: 11px 0;
+  border-bottom: 1px solid #edf1f3; min-width: 0;
+}
+.worker-data-row:last-child { border-bottom: 0; }
+.worker-data-icon {
+  display: grid; place-items: center; width: 33px; height: 33px; flex-shrink: 0;
+  color: #344f6a; background: #f4f7f9; border-radius: 9px;
+}
+.worker-data-row dt { font-size: 11px; color: #62788a; }
+.worker-data-row dd { margin: 3px 0 0; font-size: 13px; color: #172c43; font-weight: 600; overflow-wrap: anywhere; }
+.worker-pay-stats {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 13px 15px;
+  border-radius: 9px; background: #f4f7f9;
+}
+.worker-pay-stats > div + div { border-left: 1px solid #dbe5e9; padding-left: 15px; }
+.worker-pay-stats span, .worker-last-payment span { display: block; color: #62788a; font-size: 11px; }
+.worker-pay-stats strong { display: block; font-size: 19px; font-weight: 650; margin-top: 4px; overflow-wrap: anywhere; }
+.worker-chart-heading { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; justify-content: space-between; margin-top: 18px; }
+.worker-chart-heading h3 { font-size: 13px; font-weight: 600; margin: 0; }
+.worker-chart-heading span { font-size: 11px; color: #62788a; }
+.worker-last-payment {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  border-top: 1px solid #e3ebef; padding-top: 12px;
+}
+.worker-last-payment small { display: block; color: #344f6a; font-size: 12px; margin-top: 3px; letter-spacing: 0; }
+.worker-last-payment strong { font-size: 15px; }
+.worker-profile-section { padding: 22px; min-width: 0; }
+.worker-history-tools { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.worker-history-search {
+  display: flex; align-items: center; gap: 7px; padding: 0 10px;
+  border: 1px solid #d5e1e6; border-radius: 8px; color: #62788a; max-width: 100%;
+}
+.worker-history-search input { border: 0; padding: 8px 0; min-width: 0; font-size: 13px; }
+.worker-filter-group { display: flex; flex-wrap: wrap; gap: 3px; padding: 3px; background: #f4f7f9; border-radius: 9px; }
+.worker-filter-group button { border: 0; background: transparent; padding: 7px 10px; font-size: 12px; color: #62788a; }
+.worker-filter-group button[aria-pressed="true"] { color: #172c43; background: white; box-shadow: 0 1px 5px #172c4314; }
+.worker-profile .tablewrap { margin-top: 12px; }
+.worker-profile td, .worker-profile th { padding: 11px 12px; }
+.worker-payment-type, .worker-ability {
+  display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: #344f6a;
+  background: #f4f7f9; border-radius: 6px; padding: 4px 8px;
+}
+.worker-ability.available { background: #d5eae6; color: #172c43; }
+.worker-profile button:focus-visible, .worker-back-link:focus-visible {
+  outline: 2px solid #78bdb5; outline-offset: 2px;
+}
+@media (max-width: 850px) {
+  .worker-cover { flex-wrap: wrap; }
+  .worker-cover-total { border-left: 0; border-top: 1px solid #ffffff26; padding: 12px 0 0; flex-basis: 100%; }
+  .worker-overview-grid { grid-template-columns: 1fr; }
+  .worker-personal { border-right: 0; border-bottom: 1px solid #e3ebef; }
+}
+@media (max-width: 500px) {
+  .worker-cover, .worker-personal, .worker-financial, .worker-profile-section { padding: 14px; }
+  .worker-identity { gap: 10px; }
+  .worker-avatar { flex-basis: 50px; height: 50px; border-width: 2px; font-size: 20px; border-radius: 12px; }
+  .worker-profile-nav { padding: 0 12px; gap: 10px; }
+  .worker-profile-nav button { font-size: 12px; padding: 12px 0 10px; }
+  .worker-pay-stats strong { font-size: 15px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .worker-tab-content { animation: none; }
+}

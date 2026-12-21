@@ -1,0 +1,83 @@
+.custom-select {
+  position: relative;
+  min-width: 145px;
+  max-width: 100%;
+  color: #172c43;
+  font-size: 13px;
+}
+.custom-select-trigger {
+  width: 100%;
+  min-height: 38px;
+  justify-content: space-between;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: white;
+}
+.custom-select-trigger span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.custom-select-trigger svg {
+  flex-shrink: 0;
+  color: #62788a;
+  transition: transform .18s ease;
+}
+.custom-select-trigger .rotated {
+  transform: rotate(180deg);
+}
+.custom-select-trigger[aria-expanded="true"] {
+  border-color: #78bdb5;
+  background: #f4f7f9;
+}
+.custom-select-menu {
+  position: absolute;
+  top: calc(100% + 5px);
+  left: 0;
+  min-width: 100%;
+  width: max-content;
+  max-width: min(320px, 85vw);
+  max-height: 240px;
+  overflow-y: auto;
+  z-index: 15;
+  background: white;
+  border: 1px solid #d5eae6;
+  border-radius: 10px;
+  padding: 4px;
+  box-shadow: 0 8px 24px #172c431a;
+  animation: select-open .15s ease-out;
+}
+.custom-select-menu button {
+  width: 100%;
+  justify-content: space-between;
+  text-align: left;
+  border: 0;
+  border-radius: 6px;
+  padding: 8px 10px;
+  background: transparent;
+  font-weight: 400;
+}
+.custom-select-menu button:hover,
+.custom-select-menu button:focus-visible {
+  background: #f4f7f9;
+  outline: 2px solid #78bdb5;
+  outline-offset: -2px;
+}
+.custom-select-menu button.selected {
+  background: #d5eae6;
+  font-weight: 600;
+}
+.custom-field {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.custom-field .custom-select-menu {
+  width: 100%;
+  max-width: 100%;
+}
+@keyframes select-open {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}

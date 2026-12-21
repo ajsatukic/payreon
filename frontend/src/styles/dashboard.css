@@ -1,0 +1,385 @@
+.bento {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.span2 {
+  grid-column: span 2;
+}
+.panel,
+.hero {
+  border-radius: 19px;
+  padding: 23px;
+  min-width: 0;
+  box-shadow: 0 5px 22px #172c4308;
+}
+.panel {
+  background: white;
+  border: 1px solid #e3ebef;
+}
+.hero {
+  background: radial-gradient(ellipse at top right, #344f6a, #172c43 75%);
+  color: white;
+  overflow: hidden;
+}
+.hero small,
+.hero p {
+  color: #d5eae6;
+}
+.heroamount {
+  font-size: clamp(30px, 4vw, 52px);
+  font-weight: 650;
+  letter-spacing: -2px;
+  margin-top: 12px;
+}
+.metrics {
+  display: flex;
+  gap: 24px;
+  border-top: 1px solid #ffffff25;
+  padding-top: 16px;
+  flex-wrap: wrap;
+}
+.metrics div {
+  font-size: 12px;
+  color: #d5eae6;
+}
+.metrics strong {
+  display: block;
+  font-size: 23px;
+  color: white;
+}
+.mint {
+  background: #d5eae6;
+}
+.donut {
+  position: relative;
+}
+.donut > div:last-child {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  pointer-events: none;
+}
+.donut strong {
+  font-size: 38px;
+}
+.dept {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+.dept > div {
+  border-radius: 9px;
+  padding: 12px;
+  min-height: 76px;
+  overflow-wrap: anywhere;
+}
+.dept small {
+  color: inherit;
+  letter-spacing: 0;
+}
+.dept strong {
+  display: block;
+  font-size: 24px;
+}
+.heat {
+  display: grid;
+  grid-template-columns: repeat(14, 1fr);
+  gap: 5px;
+}
+.heat div {
+  height: 15px;
+  border-radius: 3px;
+}
+.monitor {
+  background: #344f6a;
+  color: white;
+}
+.monitor small,
+.monitor p {
+  color: #d5eae6;
+}
+.monitor h1 {
+  font-size: 48px;
+}
+.monitor button {
+  margin-top: 18px;
+}
+
+/* Dinamika isplata */
+.dynamics-panel {
+  display: flex;
+  flex-direction: column;
+}
+.analytics-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.analytics-heading select {
+  font-size: 12px;
+  padding: 8px;
+}
+.analytics-chart {
+  flex: 1;
+  min-height: 270px;
+  height: 300px;
+  margin: 20px 0 10px;
+}
+.analytics-summary {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  border-top: 1px solid #e3ebef;
+  padding-top: 14px;
+}
+.analytics-summary strong {
+  display: block;
+  margin-top: 5px;
+  color: #172c43;
+  font-size: 19px;
+}
+
+/* Raspodjela troškova */
+.department-list {
+  display: grid;
+  gap: 10px;
+  margin: 18px 0;
+}
+.department-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12px;
+}
+.department-label span {
+  overflow-wrap: anywhere;
+}
+.department-label strong {
+  color: #344f6a;
+  white-space: nowrap;
+}
+.department-track {
+  height: 6px;
+  border-radius: 8px;
+  background: #e8eef1;
+  margin-top: 5px;
+  overflow: hidden;
+}
+.department-fill {
+  height: 100%;
+  border-radius: 8px;
+}
+.department-note {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 0;
+}
+
+/* Legenda kalendara */
+.heat-legend {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+.heat-legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #62788a;
+}
+.heat-legend-item span:first-child {
+  width: 13px;
+  height: 13px;
+  border-radius: 3px;
+}
+/* Compact dashboard */
+
+.bento {
+  gap: 12px;
+}
+
+.bento .panel,
+.bento .hero {
+  padding: 16px;
+  border-radius: 14px;
+}
+
+.bento h2 {
+  font-size: 16px;
+  margin: 5px 0 10px;
+}
+
+.bento small {
+  font-size: 10px;
+}
+
+.bento p {
+  font-size: 12px;
+}
+
+.heroamount {
+  font-size: clamp(26px, 3vw, 36px);
+  letter-spacing: -1px;
+  margin-top: 6px;
+}
+
+.metrics {
+  gap: 20px;
+  padding-top: 10px;
+}
+
+.metrics strong {
+  font-size: 19px;
+}
+
+.donut strong {
+  font-size: 30px;
+}
+
+/* Dinamika isplata */
+
+.analytics-chart {
+  flex: none;
+  height: 230px;
+  min-height: 230px;
+  margin: 10px 0 6px;
+}
+
+.analytics-summary {
+  padding-top: 10px;
+  gap: 16px;
+}
+
+.analytics-summary strong {
+  font-size: 16px;
+}
+
+/* Raspodjela troškova */
+
+.department-list {
+  gap: 5px;
+  margin: 10px 0;
+}
+
+.department-label {
+  font-size: 12px;
+}
+
+.department-track {
+  height: 5px;
+  margin-top: 3px;
+}
+
+/* Kalendar isplata */
+
+.heat {
+  gap: 4px;
+}
+
+.heat div {
+  height: 11px;
+}
+
+.heat-legend {
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.heat-legend-item {
+  font-size: 11px;
+}
+
+/* SQL monitor */
+
+.monitor h1 {
+  font-size: 34px;
+}
+
+.monitorlink {
+  font-size: 12px;
+  margin-top: 12px;
+}
+
+/* Zaglavlje dashboarda */
+
+.intro p {
+  font-size: 13px;
+}
+
+.intro .primary {
+  padding: 8px 12px;
+  font-size: 13px;
+}
+/* Kompaktnija raspodjela troškova */
+
+.department-list {
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.department-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr) 42px;
+  align-items: center;
+  gap: 8px;
+}
+
+.department-label {
+  display: contents;
+}
+
+.department-label span {
+  grid-column: 1;
+  grid-row: 1;
+  font-size: 12px;
+}
+
+.department-track {
+  grid-column: 2;
+  grid-row: 1;
+  height: 6px;
+  margin: 0;
+}
+
+.department-label strong {
+  grid-column: 3;
+  grid-row: 1;
+  font-size: 12px;
+  text-align: right;
+}
+
+/* Kompaktnija dinamika isplata */
+
+.analytics-chart {
+  height: 210px;
+  min-height: 210px;
+  margin: 8px 0 4px;
+}
+
+.analytics-summary {
+  padding-top: 8px;
+  gap: 20px;
+}
+
+.analytics-summary strong {
+  font-size: 15px;
+}
+
+/* Kalendar */
+
+.heat div {
+  height: 10px;
+}
+
+.heat-legend {
+  margin-top: 8px;
+}

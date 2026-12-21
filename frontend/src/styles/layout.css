@@ -1,0 +1,292 @@
+.shell {
+  display: grid;
+  grid-template-columns: 225px minmax(0, 1fr);
+  min-height: 100vh;
+  transition: grid-template-columns 0.25s ease;
+}
+
+.shell.compact {
+  grid-template-columns: 72px minmax(0, 1fr);
+}
+
+/* Sidebar */
+
+.sidebar {
+  background: #172c43;
+  color: white;
+
+  position: sticky;
+  top: 0;
+
+  height: 100dvh;
+  box-sizing: border-box;
+
+  padding: 20px 14px;
+
+  display: flex;
+  flex-direction: column;
+
+  overflow: hidden;
+}
+
+/* Naziv aplikacije */
+
+.brand {
+  font-size: 32px;
+  font-weight: 750;
+  letter-spacing: -2px;
+  color: white;
+}
+
+.brand span {
+  color: #78bdb5;
+}
+
+/* Otvaranje i zatvaranje menija */
+
+.sidebar .sidebar-toggle {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex-shrink: 0;
+  gap: 2px;
+
+  background: transparent;
+  border: none;
+  padding: 4px 10px 16px;
+
+  color: #78bdb5;
+  cursor: pointer;
+  text-align: left;
+}
+
+.sidebar-toggle:hover {
+  opacity: 0.85;
+}
+
+.sidebar-toggle small {
+  color: #78bdb5;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+}
+
+/* Navigacija */
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  gap: 4px;
+}
+
+.sidebar .navbtn {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  gap: 10px;
+
+  height: clamp(22px, calc((100dvh - 180px) / 12), 42px);
+  flex-shrink: 0;
+  padding: 0 10px;
+
+  border: none;
+  border-radius: 9px;
+
+  background: transparent;
+  color: #c2d3df;
+
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.sidebar .navbtn svg {
+  flex-shrink: 0;
+}
+
+.sidebar .navbtn:hover,
+.sidebar .active {
+  background: #344f6a;
+  color: white;
+}
+
+.sidebar .active svg {
+  color: #78bdb5;
+}
+
+/* Zatvoreni sidebar */
+
+.compact .sidebar {
+  padding: 20px 10px;
+}
+
+.compact .sidebar-toggle {
+  align-items: center;
+  justify-content: center;
+  padding: 8px 0 24px;
+}
+
+.compact .sidebar .navbtn {
+  justify-content: center;
+  padding: 0;
+}
+
+.sidebar .logout {
+  margin-top: auto;
+
+  border-top: 1px solid #344f6a;
+  border-radius: 0;
+
+  flex-shrink: 0;
+}
+main {
+  padding: 28px 34px;
+  max-width: 1600px;
+  width: 100%;
+  margin: auto;
+  align-self: start;
+}
+header,
+.toolbar,
+.intro,
+.headeractions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+header {
+  margin-bottom: 22px;
+}
+header h1 {
+  margin-top: 5px;
+}
+.avatar {
+  background: #d5eae6;
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+.icon {
+  padding: 8px;
+  border: 0;
+  background: transparent;
+}
+.primary {
+  background: #172c43;
+  color: white;
+  border-color: #172c43;
+  font-weight: 600;
+}
+.primary:hover {
+  background: #344f6a;
+}
+.content {
+  display: grid;
+  gap: 18px;
+}
+
+aside a.navbtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 9px;
+  text-decoration: none;
+}
+/* ========================================
+   HEADER
+======================================== */
+
+.workspace-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 20px;
+  padding-bottom: 22px;
+  margin-bottom: 24px;
+
+  border-bottom: 1px solid #dbe4e9;
+}
+
+.header-title h1 {
+  margin: 0 0 8px;
+
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -1.3px;
+
+  color: #172c43;
+}
+
+.header-date {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  font-size: 13px;
+  color: #62788a;
+}
+
+.header-date span {
+  text-transform: capitalize;
+}
+
+/* Linija između ikonica i korisnika */
+
+.header-divider {
+  width: 1px;
+  height: 36px;
+
+  margin: 0 4px;
+  background: #dbe4e9;
+}
+
+/* Korisnički profil */
+
+.header-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+
+  background: #d5eae6;
+  color: #172c43;
+
+  border: 1px solid #b9d9d4;
+  border-radius: 12px;
+
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.profile-info strong {
+  font-size: 14px;
+  color: #172c43;
+}
+
+.profile-info small {
+  font-size: 11px;
+  color: #62788a;
+  letter-spacing: 0;
+}

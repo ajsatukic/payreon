@@ -1,0 +1,5 @@
+.language-flag {
+  display: grid; place-items: center; width: 46px; height: 39px; flex-shrink: 0;
+  border: 1px solid #e3ebef; border-radius: 8px; background: white; color: #344f6a; overflow: hidden;
+}
+.language-flag img { width: 36px; height: 28px; object-fit: contain; }
