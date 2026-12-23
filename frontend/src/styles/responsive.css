@@ -51,19 +51,6 @@
   .hero {
     padding: 15px;
   }
-  .login {
-    grid-template-columns: 1fr;
-  }
-  .loginart {
-    min-height: 250px;
-    padding: 25px;
-  }
-  .loginart h1 {
-    font-size: 40px;
-  }
-  .loginform {
-    padding: 30px 0;
-  }
   .toolbar input {
     max-width: 100%;
   }

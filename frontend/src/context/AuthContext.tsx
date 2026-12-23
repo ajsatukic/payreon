@@ -33,10 +33,10 @@ export function AuthProvider({ children }: { children: ReactNode }) {
           if (active) setLoading(false);
         });
     const expired = () => setUser(null);
-    window.addEventListener("atlantic:expired", expired);
+    window.addEventListener("payreon:expired", expired);
     return () => {
       active = false;
-      window.removeEventListener("atlantic:expired", expired);
+      window.removeEventListener("payreon:expired", expired);
     };
   }, []);
   async function login(name: string, password: string) {

@@ -29,8 +29,8 @@ export function useResource<T>(loader: () => Promise<T>) {
   }, [reload]);
   useEffect(() => {
     const listener = () => void reload();
-    window.addEventListener("atlantic:refresh", listener);
-    return () => window.removeEventListener("atlantic:refresh", listener);
+    window.addEventListener("payreon:refresh", listener);
+    return () => window.removeEventListener("payreon:refresh", listener);
   }, [reload]);
   return { data, loading, error, reload };
 }

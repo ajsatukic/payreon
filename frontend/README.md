@@ -1,17 +1,13 @@
-# Atlantic Luxe — Payroll Intelligence (v2)
+# Payreon — frontend
 
 Modularni React frontend za postojeći FastAPI + MySQL projekat Karton isplate.
-Dizajn i paleta ostaju isti: Midnight Navy, Atlantic Blue, Sea Mint, Aqua Mist i Cloud.
+Paleta boja: tamnoplava, atlantsko plava, mentol, svijetla aqua i svijetlosiva.
 
 ## Instalacija na Windowsu
 
-1. Zaustavi stari frontend (Ctrl+C u terminalu s Vite serverom). Backend i MySQL mogu ostati pokrenuti.
-2. U glavnom direktoriju projekta preimenuj postojeći folder frontend u frontend-stari (rezervna kopija).
-3. Raspakuj ZIP u glavni direktorij projekta, tako da frontend/package.json postoji.
-4. Otvori PowerShell u novom frontend direktoriju i pokreni:
+U direktoriju frontend pokreni:
 
 ```powershell
-cd "$HOME\OneDrive\Desktop\karton-isplate\frontend"
 npm ci
 npm run dev
 ```

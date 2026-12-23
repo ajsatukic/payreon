@@ -163,15 +163,6 @@ header {
 header h1 {
   margin-top: 5px;
 }
-.avatar {
-  background: #d5eae6;
-  border-radius: 50%;
-  width: 42px;
-  height: 42px;
-  display: grid;
-  place-items: center;
-  font-weight: 700;
-}
 .icon {
   padding: 8px;
   border: 0;

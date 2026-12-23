@@ -33,11 +33,6 @@ tr:hover td {
   background: transparent;
   font-weight: 650;
 }
-.pill {
-  background: #d5eae6;
-  padding: 5px 9px;
-  border-radius: 20px;
-}
 .empty {
   padding: 32px;
   text-align: center;
@@ -92,7 +87,6 @@ tr:hover td {
   box-shadow: -10px 0 50px #172c4333;
 }
 .drawer label,
-.loginform label,
 .toolbar label {
   display: grid;
   gap: 6px;
@@ -117,20 +111,15 @@ tr:hover td {
 .command button {
   justify-content: flex-start;
 }
-.details,
-.reportstats {
+.details {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
   gap: 20px;
 }
-.details strong,
-.reportstats strong {
+.details strong {
   display: block;
   font-size: 18px;
   margin-top: 6px;
-}
-.reportstats {
-  margin-top: 25px;
 }
 
 .pagination {
@@ -161,10 +150,6 @@ tr:hover td {
   align-items: center;
   gap: 4px;
   text-decoration: none;
-}
-.subtle {
-  margin-top: 12px;
-  font-size: 12px;
 }
 .monitorlink {
   display: inline-flex;

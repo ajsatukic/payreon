@@ -76,7 +76,7 @@ const currentDate =
           className="icon"
           onClick={() =>
             window.dispatchEvent(
-              new Event("atlantic:refresh")
+              new Event("payreon:refresh")
             )
           }
           title="Osvježi"

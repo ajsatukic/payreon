@@ -12,7 +12,7 @@ export function useMutation() {
       await fn();
       onSuccess?.();
       setNotice("Promjene su sačuvane.");
-      window.dispatchEvent(new Event("atlantic:refresh"));
+      window.dispatchEvent(new Event("payreon:refresh"));
       return true;
     } catch (e) {
       setError(errorMessage(e));

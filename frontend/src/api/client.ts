@@ -1,4 +1,4 @@
-const KEY = "atlantic_token";
+const KEY = "payreon_token";
 export const getToken = () => sessionStorage.getItem(KEY);
 export function setToken(token: string | null) {
   if (token) sessionStorage.setItem(KEY, token);
@@ -26,7 +26,7 @@ export async function api<T>(
   const data: unknown = await response.json().catch(() => null);
   if (response.status === 401 && path !== "/auth/login") {
     setToken(null);
-    window.dispatchEvent(new Event("atlantic:expired"));
+    window.dispatchEvent(new Event("payreon:expired"));
   }
   if (!response.ok) {
     const detail =

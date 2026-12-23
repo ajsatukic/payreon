@@ -3,7 +3,6 @@ uvicorn[standard]
 mysql-connector-python
 python-dotenv
 PyJWT
-argon2-cffi
 pydantic
 pydantic-settings
-python-multipartpwdlib[argon2]
+pwdlib[argon2]
